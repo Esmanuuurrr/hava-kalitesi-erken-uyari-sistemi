@@ -1,0 +1,9 @@
+holidays
+joblib
+numpy
+openpyxl
+pandas
+plotly
+requests
+scikit-learn
+streamlit

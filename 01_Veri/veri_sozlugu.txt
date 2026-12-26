@@ -1,0 +1,28 @@
+====================================================================
+G11 - ŞEHİRLERDE HAVA KALİTESİ ERKEN UYARI SİSTEMİ
+VERİ SÖZLÜĞÜ (DATA DICTIONARY)
+====================================================================
+
+1. VERİ KAYNAĞI VE KAPSAMI
+- Kaynak: Open-Meteo Air Quality API ve Historical Weather Archive API
+- Kapsam: Mersin, Adana, İstanbul ve Ankara illeri
+- Tarih Aralığı: 01.11.2024 - 15.11.2026 (2 yıllık saatlik veri)
+- Toplam Satır Sayısı: 71.520 saatlik gözlem (Her il için 17.880 saat)
+- Dosya Adı: ham_hava_verisi.csv
+
+2. SÜTUN AÇIKLAMALARI (HAM VERİ SETİ)
+- time                 : Gözlemin tarih ve saat bilgisi (YYYY-AA-GG SS:DD formatında, Europe/Istanbul saat dilimi).
+- sehir                : Gözlemin ait olduğu il adı (Mersin, Adana, Istanbul, Ankara).
+- pm10                 : Çapı 10 mikrometreden küçük partikül madde yoğunluğu (µg/m³).
+- pm2_5                : Çapı 2.5 mikrometreden küçük ince partikül madde yoğunluğu (µg/m³). Projenin ana hedef değişkenidir.
+- nitrogen_dioxide     : Havadaki Azot Dioksit (NO2) gazı yoğunluğu (µg/m³). Başlıca kaynağı motorlu taşıt egzozlarıdır.
+- ozone                : Yer seviyesindeki Ozon (O3) gazı yoğunluğu (µg/m³).
+- temperature_2m       : Yerden 2 metre yükseklikteki hava sıcaklığı (°C).
+- relative_humidity_2m : Yerden 2 metre yükseklikteki bağıl nem oranı (%).
+- precipitation        : Saatlik toplam yağış miktarı (mm). Havadaki partikülleri temizleyici (yıkayıcı) etkiye sahiptir.
+- wind_speed_10m       : Yerden 10 metre yükseklikteki rüzgar hızı (km/sa).
+- wind_direction_10m   : Yerden 10 metre yükseklikteki rüzgarın esiş yönü (0° - 360° arası açı; örn. 225° Lodos, 45° Poyraz).
+
+3. ÖNEMLİ METODOLOJİ NOTU
+Open-Meteo verileri atmosferik yeniden analiz (reanalysis) ve sayısal hava tahmini modellerine dayanmaktadır; doğrudan fiziksel yer istasyonu ölçümü değildir.
+====================================================================
